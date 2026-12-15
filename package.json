@@ -2,12 +2,12 @@
   "name": "angular2_responsive-nav",
   "version": "0.0.0",
   "scripts": {
-    "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
-    "test": "ng test",
-    "lint": "ng lint",
-    "e2e": "ng e2e"
+    "ng": "node scripts/run-ng.js",
+    "start": "node scripts/run-ng.js serve",
+    "build": "node scripts/run-ng.js build",
+    "test": "node scripts/run-ng.js test",
+    "lint": "node scripts/run-ng.js lint",
+    "e2e": "node scripts/run-ng.js e2e"
   },
   "author": "Luis Angel Peña Zuñiga",
   "keywords": [

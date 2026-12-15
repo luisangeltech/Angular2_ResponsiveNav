@@ -11,6 +11,8 @@ import { MaterialModule } from './material/material.module';
 import { HeaderComponent } from './navigation/header/header.component';
 import { SidenavListComponent } from './navigation/sidenav-list/sidenav-list.component';
 import { LayoutComponent } from './layout/layout.component';
+import { OwnerComponent } from './owner/owner.component';
+import { AccountComponent } from './account/account.component';
 
 @NgModule({
   declarations: [
@@ -18,7 +20,9 @@ import { LayoutComponent } from './layout/layout.component';
     HomeComponent,
     HeaderComponent,
     SidenavListComponent,
-    LayoutComponent
+    LayoutComponent,
+    OwnerComponent,
+    AccountComponent
   ],
   imports: [
     BrowserModule,

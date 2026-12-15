@@ -8,9 +8,9 @@ describe('workspace-project App', () => {
     page = new AppPage();
   });
 
-  it('should display welcome message', async () => {
+  it('should display brand title', async () => {
     await page.navigateTo();
-    expect(await page.getTitleText()).toEqual('ResponsiveNav app is running!');
+    expect(await page.getTitleText()).toEqual('Owner-Account');
   });
 
   afterEach(async () => {

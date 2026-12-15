@@ -9,7 +9,7 @@ export class SidenavListComponent implements OnInit {
 
   @Output() sidenavClose = new EventEmitter();
   constructor() { }
-  ngOnInit() {
+  ngOnInit(): void {
   }
   public onSidenavClose = () => {
     this.sidenavClose.emit();

@@ -12,7 +12,7 @@ import { MatMenuModule } from '@angular/material/menu';
 const MaterialModules = [
   MatSidenavModule, MatTabsModule, MatToolbarModule, MatIconModule, MatButtonModule,
   MatListModule, MatMenuModule
-]
+];
 
 @NgModule({
   declarations: [],

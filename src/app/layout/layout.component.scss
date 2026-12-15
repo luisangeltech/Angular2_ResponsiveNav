@@ -1,6 +1,10 @@
-.layout-wrapper{ 
-    height: 100%; 
-} 
-.flex-wrapper{ 
-    height: 100%; 
+:host {
+    display: block;
+    height: 100%;
+}
+.layout-wrapper {
+    height: 100%;
+}
+.flex-wrapper {
+    height: 100%;
 }
